@@ -1,0 +1,55 @@
+body {
+    background-color: #333;
+    box-sizing: border-box;
+}
+
+.menu > li{
+    display: inline-block;
+}
+
+.menu  li{
+    position: relative;
+}
+
+.menu  li:hover > .sub-menu {
+    display: block;
+
+}
+
+.menu > li > a {
+    display: block;
+    text-decoration: none;
+    color: #fff;
+    padding: 20px 30px;
+}
+
+.sub-menu a {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    padding: 15px;
+}
+.sub-menu {
+    width: 200px;
+    background-color: #fff;
+    position: absolute;
+    display: none;
+}
+
+.sub-menu a {
+    display: block;
+    border-bottom: 1px solid #333;
+    color: #333
+}
+
+.sub-menu a:hover {
+    background-color: aquamarine;
+    color: #000;
+}
+
+.sub-menu .sub-menu {
+    left: 100%;
+    top: 0;
+}
+
+
